@@ -171,6 +171,13 @@ h1,h2,h3,.cinzel{font-family:'Cinzel',serif;letter-spacing:.04em}
 .destiny{font-style:italic;color:var(--ink-dim);font-size:14px;line-height:1.5;margin:20px 6px 6px;padding-top:18px;border-top:1px solid var(--line)}
 .order-no{font-family:'Cinzel';font-size:13px;letter-spacing:.2em;color:var(--gold);margin-top:14px}
 
+/* quiz cta */
+.quiz-cta{margin-top:30px;padding-top:24px;border-top:1px solid var(--line);width:100%;max-width:380px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px}
+.quiz-cta-label{font-style:italic;color:var(--ink-dim);font-size:14px}
+.btn-quiz{font-family:'Cinzel',serif;font-size:13px;letter-spacing:.1em;color:var(--gold);background:none;border:1px solid var(--gold-dim);padding:13px 28px;border-radius:30px;cursor:pointer;transition:.25s;text-decoration:none;display:inline-block}
+.btn-quiz:hover{border-color:var(--gold);background:rgba(201,162,75,.08);box-shadow:0 0 18px rgba(201,162,75,.15)}
+.btn-quiz:active{transform:scale(.96)}
+
 /* reroll pill */
 .reroll-info{font-size:12px;color:var(--ink-dim);letter-spacing:.08em;margin-top:14px}
 .reroll-info b{color:var(--gold)}
@@ -317,6 +324,10 @@ h1,h2,h3,.cinzel{font-family:'Cinzel',serif;letter-spacing:.04em}
     <button class="btn-ghost" id="shareBtn" data-i18n="share">📸 Teile dein Schicksal</button>
     <button class="btn-primary" id="restartBtn" data-i18n="again">Neues Ritual</button>
   </div>
+  <div class="quiz-cta">
+    <div class="quiz-cta-label" data-i18n="quizwait">Während du wartest…</div>
+    <a class="btn-quiz" id="quizBtn" href="https://studio--studio-7125849648-1c748.us-central1.hosted.app" target="_blank" rel="noopener" data-i18n="quizbtn">🧪 Teste dein Wissen</a>
+  </div>
 </section>
 
 <script>
@@ -412,6 +423,8 @@ const I18N = {
   yourdrink:{de:'Dein Alchemist-Drink',en:'Your Alchemist Drink'},
   share:{de:'📸 Teile dein Schicksal',en:'📸 Share your destiny'},
   again:{de:'Neues Ritual',en:'New Ritual'},
+  quizwait:{de:'Während du wartest…',en:'While you wait…'},
+  quizbtn:{de:'🧪 Teste dein Wissen',en:'🧪 Test your knowledge'},
   withalc:{de:'Mit Alkohol',en:'With alcohol'},
   noalc:{de:'Ohne Alkohol',en:'Alcohol-free'},
   spiritchosen:{de:'Dein Geist wurde gewählt',en:'Your spirit has been chosen'},
